@@ -1,0 +1,15 @@
+Title: Senior Python Developer
+Experience Required: 4+ Years
+
+We are looking for a Senior Python Developer to join our backend team. You will be responsible for designing and developing robust microservices and REST APIs using FastAPI and Django.
+
+Key Skills Required:
+- Strong proficiency in Python 3.10+
+- Solid experience with FastAPI, Starlette, and Pydantic
+- Good understanding of PostgreSQL, SQLAlchemy, and ORM patterns
+- Experience with Docker and containerized deployments
+- Knowledge of NLP, spaCy, and Scikit-learn is a huge plus
+- Familiarity with CI/CD and automated testing
+
+Responsibilities:
+Build high-performance Apis for our AI engine. Collaborate with frontend React developers.

@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pyjwt
+pydantic[email]
+passlib[bcrypt]
+python-multipart
+pymupdf
+python-docx
+scikit-learn
+spacy
+nltk
